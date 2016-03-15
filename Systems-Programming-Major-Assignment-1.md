@@ -1,5 +1,3 @@
-# Systems Programming Major Assignment 1
-
 ## The Shell and System Calls
 
 Due: 11:59 PM on Wednesday, March 30, 2016
