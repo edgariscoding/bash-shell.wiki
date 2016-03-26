@@ -1,5 +1,3 @@
-## Sample Output Requirements
-
 ```
 mat0299@faculty:~/csce3600/sp16/major1Dir$ ls
 a.out batch1 batch2 file1 file2 makefile shell.c
