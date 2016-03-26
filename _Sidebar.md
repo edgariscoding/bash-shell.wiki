@@ -9,5 +9,5 @@
 * [Grading](https://github.com/unt-sysprog-team/major-assignment-1/wiki/Major-Assignment-1---Spec#grading)
 * [Submission](https://github.com/unt-sysprog-team/major-assignment-1/wiki/Major-Assignment-1---Spec#submission)
 
-**Sample Output**
+**Output**
 * [Sample Output Requirements](https://github.com/unt-sysprog-team/major-assignment-1/wiki/Sample-Output-Requirements)
